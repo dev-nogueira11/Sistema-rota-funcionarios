@@ -1,0 +1,57 @@
+[
+  {
+    "nome": "Linha Leste",
+    "horarioSaida": "07:00",
+    "motorista": {
+      "cnh": "12345678900",
+      "veiculo": "Mercedes 2022",
+      "rota": "Linha Leste",
+      "nome": "Carlos Rota",
+      "matricula": "55555",
+      "email": "carlos@empresa.com"
+    },
+    "paradas": [
+      "Terminal Central",
+      "Shopping",
+      "Praça da Matriz",
+      "Empresa"
+    ],
+    "funcionarios": [
+      {
+        "pontoEmbarque": "Ponto da Praça",
+        "horario": "07:30",
+        "nome": "João Silva",
+        "matricula": "12345",
+        "email": "joao@email"
+      },
+      {
+        "pontoEmbarque": "Ponto do Centro",
+        "horario": "08:15",
+        "nome": "Maria Souza",
+        "matricula": "67890",
+        "email": "maria@email"
+      },
+      {
+        "pontoEmbarque": "rua 35 lirio do vale 2",
+        "horario": "05:15",
+        "nome": "welter",
+        "matricula": "6987",
+        "email": "welter@"
+      },
+      {
+        "pontoEmbarque": "Lirio do vale 2",
+        "horario": "05:15",
+        "nome": "Welter Fernandes Nogueira",
+        "matricula": "6987",
+        "email": "welternogueira471@gmail.com"
+      },
+      {
+        "pontoEmbarque": "Ponto do Shopping",
+        "horario": "07:45",
+        "nome": "José Santos",
+        "matricula": "11223",
+        "email": "jose@email"
+      }
+    ]
+  }
+]

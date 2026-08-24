@@ -1,0 +1,26 @@
+[
+  {
+    "cnh": "12345678900",
+    "veiculo": "Mercedes 2022",
+    "rota": "Linha Leste",
+    "nome": "Carlos Rota",
+    "matricula": "55555",
+    "email": "carlos@empresa.com"
+  },
+  {
+    "cnh": "98765432100",
+    "veiculo": "Volvo 2023",
+    "rota": "Linha Oeste",
+    "nome": "Ana Paula",
+    "matricula": "66666",
+    "email": "ana@empresa.com"
+  },
+  {
+    "cnh": "12358943",
+    "veiculo": "microonibus",
+    "rota": "rota sul",
+    "nome": "welter",
+    "matricula": "6987",
+    "email": "welternogueira471@gmail.com"
+  }
+]
